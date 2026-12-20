@@ -1,0 +1,6 @@
+{
+  "name": "Stacey & Co.",
+  "description": "Oficina virtual interactiva con nueve empleados impulsados por IA que caminan, conversan y producen entregables reales para tu agencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
